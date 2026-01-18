@@ -1,0 +1,235 @@
+/* Genel Sıfırlama ve Font Ayarları */
+body {
+    font-family: 'Roboto', sans-serif; /* Google Fonts'tan seçilen font */
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5; /* Hafif gri arka plan */
+    color: #333;
+}
+
+/*header start*/
+
+header {
+    height: 100px;
+    border-bottom: 2px solid rgba(52, 31, 152, 0.06);
+    padding: 0 40px;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+header nav .logo a {
+    color: rgb(12, 11, 11);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    column-gap: 30px;
+}
+
+nav ul li a {
+    color: rgb(14, 1, 1);
+    text-decoration: none;
+    transition: color .25s ease;
+}
+nav ul li a:hover {
+    color: #158399;
+}
+
+nav .menu {
+    display: flex;
+    align-items: center;
+    column-gap: 48px;
+}
+
+nav .menu .menu-button {
+    color: #03272e;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 12px 24px;
+    border-radius: 56px;
+    transition: all .25s ease;
+}
+
+nav .menu .menu-button:hover {
+    background-color: #024719;
+    color: white;
+}
+
+/*header end*/
+/*video start*/
+video{
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+/*video end*/
+
+
+
+
+
+/* Vurgulanan sekme (BilgeAdam Boost örneğindeki gibi) */
+.active-link {
+    background-color: #333; /* Koyu arka plan */
+    color: #fff !important;
+    font-weight: 700;
+}
+
+.active-link:hover {
+    background-color: #444;
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #333;
+    cursor: pointer;
+}
+
+/* --- İçerik Alanı Stilleri --- */
+.content-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.why-us-section {
+    padding: 40px 0;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #ff8c00; /* Turuncu vurgu rengi */
+    border-bottom: 3px solid #ff8c00;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Özellikler Listesi Stilleri */
+.features-list {
+    list-style: none;
+    padding: 0;
+}
+
+.features-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.icon {
+    font-size: 20px;
+    color: #ff8c00; /* Turuncu ikon rengi */
+    margin-right: 15px;
+    min-width: 25px;
+    text-align: center;
+    padding-top: 5px;
+}
+
+.text {
+    flex-grow: 1;
+}
+
+/* --- Alt Bilgi (Footer) Stilleri --- */
+.footer {
+    background-color: #222;
+    color: #ccc;
+    padding: 40px 50px 20px;
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto 20px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 20px;
+}
+
+.footer-links h4 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+.click-link {
+    color: #007bff;
+    font-weight: bold;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+    color: #888;
+}
+
+/* --- Responsive Ayarlar (Küçük Ekranlar İçin) --- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        padding: 10px 20px;
+    }
+
+    .nav-links {
+        display: none; /* Mobilde bağlantıları gizle */
+        width: 100%;
+        order: 3; /* Alt satıra indir */
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links a {
+        margin: 5px 0;
+        padding: 10px;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .search-btn {
+        margin-left: auto;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links > div {
+        margin-bottom: 20px;
+    }
+}

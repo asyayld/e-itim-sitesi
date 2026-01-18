@@ -1,0 +1,117 @@
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --accent: #16a34a; /* yeşil ton */
+  --shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  /* Arka plan: IEFAF watermark efekti */
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(0,0,0,0.03) 0,
+    rgba(0,0,0,0.03) 1px,
+    transparent 1px,
+    transparent 40px
+  ), repeating-linear-gradient(
+    -45deg,
+    rgba(0,0,0,0.03) 0,
+    rgba(0,0,0,0.03) 1px,
+    transparent 1px,
+    transparent 40px
+  );
+  position: relative;
+}
+
+body::before {
+  content: "IEFAF";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 150px;
+  color: rgba(0,0,0,0.05);
+  transform: translate(-50%, -50%) rotate(-30deg);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.register-card {
+  background: var(--card);
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  position: relative;
+  z-index: 1; /* yazının üstünde gözükmesi için */
+}
+
+.register-card h2 {
+  margin: 0 0 20px 0;
+  font-size: 1.5rem;
+  color: var(--accent);
+}
+
+.register-card label {
+  display: block;
+  text-align: left;
+  margin-bottom: 6px;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.register-card input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+}
+
+.register-card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.register-card button:hover {
+  background: #15803d;
+}
+
+.register-card .login-link {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.register-card .login-link a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.register-card .login-link a:hover {
+  text-decoration: underline;
+}
